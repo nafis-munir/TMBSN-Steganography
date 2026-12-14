@@ -1,0 +1,3 @@
+numpy
+Pillow
+# Install PyTorch separately for your platform.
