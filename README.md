@@ -1,5 +1,4 @@
-# TM-BSN grayscale pixel prediction — training only
-
+# TM-BSN grayscale pixel prediction
 This package contains the training portion of a course project using the upstream TM-BSN architecture. The original training loop, patch augmentation, MSE objective and numerical blind-spot check are retained. The training entry point has been separated from downstream experiments; checkpoint metadata uses filenames instead of absolute paths.
 
 ## Setup
