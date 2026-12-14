@@ -30,7 +30,3 @@ python pixel_project.py --covers covers --out smoke --limit 20 --folds 2 --steps
 
 Five-fold cross-fitting trains a separate model on four folds and reserves the fifth fold. The script saves model checkpoints, split assignments and training configuration. It does not evaluate held-out images or run downstream experiments. The numerical blind-spot test is a spot check, not a formal proof.
 
-Before public release, confirm course publication permission and review upstream license terms. This training-only adaptation has been syntax checked but not executed with the upstream model.
-=======
-# TMBSN-Steganography
->>>>>>> ff45fa169b5293b177ab177d2989062eb6a08d50
