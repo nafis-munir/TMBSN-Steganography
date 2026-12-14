@@ -217,20 +217,8 @@ The original experimental implementation was evaluated using 1,000 held-out gray
 
 All prediction errors are measured on the original 8-bit grayscale intensity scale.
 
-## 11. Limitations
 
-- Zero padding may introduce artificial prediction errors near image boundaries.
-- Five-fold cross-fitting prevents direct same-image training overlap but does not constitute evaluation on a completely independent external dataset.
-- The numerical blind-spot verification is an empirical spot check rather than a formal proof.
-- The prediction residual is a heuristic measure of pixel unpredictability.
-
-## 12. Repository Scope
-
-This repository contains the Python implementation for model training, contextual pixel prediction and residual estimation.
-
-The subsequent embedding cost formulation, stego image generation, feature extraction and steganalysis experiments are handled separately as part of the broader research project.
-
-## 13. Acknowledgments
+## 11. Acknowledgments
 
 This implementation uses the original TM-BSN architecture developed by its respective authors and adapts it for contextual grayscale pixel prediction and five-fold cross-fitting.
 
